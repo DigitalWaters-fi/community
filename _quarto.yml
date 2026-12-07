@@ -7,7 +7,8 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - "how-tos/**.qmd"
+      - href: how-tos/connect-vre-github/connect-vre-github.md
+        text: Connect to the DIWA DataLab with GitHub
 
 execute:
   freeze: auto
