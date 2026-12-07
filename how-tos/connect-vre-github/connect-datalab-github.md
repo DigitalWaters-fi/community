@@ -1,4 +1,4 @@
-# HOW-TO: Connect your account on the DIWA Virtual Research Environment (VRE) to GitHub
+# HOW-TO: Connect your account on the DIWA DataLab to GitHub
 
 Goals:
 
